@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card" aria-label="Pomodoro timer">
+        <header class="header">
+          <h1 class="title">Pomodoro</h1>
+          <p class="subtitle">Focus for 25 minutes. Take a short break after.</p>
+        </header>
+
+        <div class="ring" id="ring" style="--progress: 0">
+          <div
+            class="time"
+            id="time"
+            role="timer"
+            aria-live="polite"
+            aria-label="Time remaining"
+          >
+            25:00
+          </div>
+        </div>
+
+        <div class="controls" role="group" aria-label="Timer controls">
+          <button class="btn primary" id="startBtn" type="button">
+            Start
+          </button>
+          <button class="btn" id="resetBtn" type="button">Reset</button>
+        </div>
+
+        <p class="hint" id="hint">Tip: Start / Pause, Reset to 25:00</p>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
